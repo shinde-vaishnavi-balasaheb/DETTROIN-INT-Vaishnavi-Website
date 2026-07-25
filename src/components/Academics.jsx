@@ -1,3 +1,4 @@
+// Academics section - displays school's academic programs and offerings
 import { academicsContent } from "../data/content";
 
 function Academics() {
