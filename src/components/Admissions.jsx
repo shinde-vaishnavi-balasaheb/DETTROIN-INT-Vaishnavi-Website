@@ -1,3 +1,4 @@
+// Admissions section - displays admission process steps and call-to-action
 import { admissionsContent } from "../data/content";
 
 function Admissions() {
