@@ -1,3 +1,4 @@
+// Contact section - contact form and school contact information
 import { useState } from "react";
 import { schoolInfo } from "../data/content";
 
