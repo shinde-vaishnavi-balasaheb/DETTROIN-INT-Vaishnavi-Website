@@ -1,3 +1,4 @@
+// About section - school overview, description and key statistics
 import { aboutContent } from "../data/content";
 
 function About() {
