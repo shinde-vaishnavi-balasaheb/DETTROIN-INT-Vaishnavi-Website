@@ -1,3 +1,5 @@
+
+// Gallery section - showcases campus photos and school life
 import { galleryImages } from "../data/content";
 
 function Gallery() {
