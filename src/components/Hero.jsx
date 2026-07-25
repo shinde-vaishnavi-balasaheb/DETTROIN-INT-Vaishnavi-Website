@@ -1,3 +1,4 @@
+// Hero section - main landing banner with title, subtitle and CTA button
 import { heroContent } from "../data/content";
 
 function Hero() {
