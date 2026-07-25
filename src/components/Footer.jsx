@@ -1,3 +1,4 @@
+// Footer section - quick links, social media and copyright information
 import { schoolInfo, footerContent } from "../data/content";
 
 function Footer() {
