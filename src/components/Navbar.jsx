@@ -1,3 +1,4 @@
+// Navbar component - sticky navigation bar with responsive mobile menu
 import { useState, useEffect } from "react";
 import { schoolInfo, navLinks } from "../data/content";
 
