@@ -1,5 +1,5 @@
 # DETTROIN-INT-YourName-Website
-
+- 
 A modern, responsive redesign of Excellence International School's website, built as part of the Dettroin Full Stack Developer Internship assignment.
 
 ## 👤 Candidate Details
@@ -10,7 +10,7 @@ A modern, responsive redesign of Excellence International School's website, buil
 
 ## 🌐 Project Details
 - **Selected Website:** Excellence International School (https://excellenceinternationalschool.com/)
-- **Live Demo Link:** [Add your Vercel deployment link here]
+- - **Live Demo Link:** https://dettroin-int-vaishnavi-website.vercel.app
 
 ## 🛠️ Technologies Used
 - React.js (Vite)
