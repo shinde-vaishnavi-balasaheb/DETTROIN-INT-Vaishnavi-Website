@@ -1,3 +1,4 @@
+// Testimonials section - displays parent and alumni feedback
 import { testimonials } from "../data/content";
 
 function Testimonials() {
